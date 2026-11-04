@@ -6,7 +6,7 @@
 
 Name: Petar Jerinic &nbsp;&nbsp;&nbsp; Abgabe: 2026-11-04 (nachgereicht)
 
-R-Skript: [2026-09-16_ggplot.R](2026-09-16_ggplot.R)
+R-Skript: [ggplot.R](ggplot.R)
 
 **Lektüre:** R4DS 2e, [Kap. 1 Data visualization](https://r4ds.hadley.nz/data-visualize.html)
 und [Kap. 2 Workflow: basics](https://r4ds.hadley.nz/workflow-basics.html) —
